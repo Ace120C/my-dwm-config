@@ -8,13 +8,13 @@ static const unsigned int borderpx  = 1;        /* border pixel of windows */
 static const unsigned int snap      = 32;       /* snap pixel */
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 1;        /* 0 means bottom bar */
-static const char *fonts[]          = { "Noto Sans CJK JP:size=12" }; /* Default: Exo-Regular size 12 */
+static const char *fonts[]          = { "SpaceMono Nerd Font:size=12","Noto Sans CJK JP:size=12" }; /* Default: Exo-Regular size 12 */
 static const char dmenufont[]       = "monospace:size=10";
-static const char col_gray1[]       = "#000000";
-static const char col_gray2[]       = "#444444";
-static const char col_gray3[]       = "#bbbbbb";
-static const char col_gray4[]       = "#eeeeee";
-static const char col_cyan[]        = "#6A5ACD"; /* magenta */
+static const char col_gray1[]       = "#6a647a"; /* Purple */
+static const char col_gray2[]       = "#ffffff"; /*4*/
+static const char col_gray3[]       = "#ffffff"; /*b*/
+static const char col_gray4[]       = "#000000"; /* Black */
+static const char col_cyan[]        = "#d8a7b1"; /* Dark Pink */
 static const char *colors[][3]      = {
 	/*               fg         bg         border   */
 	[SchemeNorm] = { col_gray3, col_gray1, col_gray2 },
@@ -69,23 +69,25 @@ static const char *brightnessUp[] = {"brightnessctl", "set", "+5%", NULL };
 static const char *brightnessDown[] = {"brightnessctl", "set", "5%-", NULL};
 static const char *screenshot[] = {"scrot", "-e", "mv $f ~/Pictures/screenshots", NULL };
 static const char *pcmanfm[] = {"pcmanfm", NULL};
-static const char *emoji[] = {"/bin/sh", "-c", "cat /home/ace/emojis/emojis.txt | dmenu -i -l 10 -fn 'Monospace-14' -nb '#000000' -nf '#9370DB' -sb '#4B0082' -sf '#ffffff' | awk '{print $1}' | tr -d '\n' | xclip -sel clip", NULL};
-static const char *clipmenu[] = {"/bin/sh", "-c", "clipmenu -i -fn 'Monospace-14' -nb '#000000' -nf '#9370DB' -sb '#4B0082' -sf '#ffffff'", NULL };
+static const char *emoji[] = {"/bin/sh", "-c", "cat /home/ace/emojis/emojis.txt | dmenu -i -l 10 -fn 'Monospace-14' -nb '#6a647a' -nf '#ffffff' -sb '#d8a7b1' -sf '#000000' | awk '{print $1}' | tr -d '\n' | xclip -sel clip", NULL};
+static const char *clipmenu[] = {"/bin/sh", "-c", "clipmenu -i -fn 'Monospace-14' -nb '#6a647a' -nf '#ffffff' -sb '#d8a7b1' -sf '#000000'", NULL };
 static const char *poweroff[] = {"poweroff", NULL};
 static const char *aseprite[] = {"aseprite", NULL};
+static const char *emacs[] = {"emacs", NULL};
 
 static const Key keys[] = {
 	/* modifier                     key        function        argument */
 	{ MODKEY,                       XK_p,      spawn,          {.v = dmenucmd } },
-	{ MODKEY,			XK_a,	   spawn,	   {.v = aseprite } },
-	{ MODKEY|ShiftMask,             XK_Return, spawn,          {.v = termcmd } },
-	{ MODKEY|ShiftMask,		XK_f,	   spawn,	   {.v = firefoxcmd } },
-	{ MODKEY|ShiftMask,		XK_w,	   fullscreen,	   {0} },
-	{ MODKEY|ShiftMask,		XK_p,	   spawn,	   {.v = pavucontrol } },
-	{ MODKEY|ShiftMask,             XK_m,      spawn,          {.v = pcmanfm } },
-	{ MODKEY|ShiftMask,		XK_o,	   spawn,	   {.v = poweroff } },
+	{ MODKEY,			            XK_a,	   spawn,	       {.v = aseprite } },
+	{ MODKEY|ShiftMask,             XK_Return, spawn,           {.v = termcmd } },
+	{ MODKEY|ShiftMask,		        XK_f,	   spawn,	     {.v = firefoxcmd } },
+	{ MODKEY|ShiftMask,		        XK_w,	   fullscreen,	                {0} },
+	{ MODKEY|ShiftMask,		        XK_p,	   spawn,	    {.v = pavucontrol } },
+	{ MODKEY|ShiftMask,             XK_m,      spawn,           {.v = pcmanfm } },
+	{ MODKEY|ShiftMask,		        XK_o,	   spawn,	       {.v = poweroff } },
 	{ 0, 	      XF86XK_MonBrightnessUp,	   spawn,	   {.v = brightnessUp } },	
-	{ 0, 	    XF86XK_MonBrightnessDown,	   spawn,	   {.v = brightnessDown } },
+	{ 0, 	    XF86XK_MonBrightnessDown,	   spawn,	 {.v = brightnessDown } },
+    { MODKEY|ShiftMask,             XK_e,      spawn,             {.v = emacs } },
 	{ MODKEY, 			XK_s,	   spawn,	   {.v = screenshot } },
 	{ MODKEY,			XK_e,	   spawn,	   {.v = emoji } },
 	{ MODKEY, 			XK_c,	   spawn,	   {.v = clipmenu } },
