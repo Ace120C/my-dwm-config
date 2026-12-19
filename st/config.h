@@ -100,26 +100,26 @@ unsigned int tabspaces = 8;
 static const char *colorname[] = {
 /* 8 normal colors */
 [0] = "#282631", /* black   */
-[1] = "#a36f78", /* red     */
+[1] = "#d8a7b1", /* red     */
 [2] = "#77dd77", /* green   */
 [3] = "#FAC898", /* yellow  */
 [4] = "#4A9DAE", /* blue    */
 [5] = "#927b9c", /* magenta */
 [6] = "#77CBDA", /* cyan    */
-[7] = "#c5bdc5", /* white   */
+[7] = "#ffffff", /* white   */
 
 /* 8 bright colors */
 [8]  = "#282631", /* black   */
-[9]  = "#a36f78", /* red     */
+[9]  = "#d8a7b1", /* red     */
 [10] = "#77dd77", /* green   */
 [11] = "#FAC898", /* yellow  */
 [12] = "#4A9DAE", /* blue    */
 [13] = "#927b9c", /* magenta */
 [14] = "#77CBDA", /* cyan    */
-[15] = "#c5bdc5", /* white   */
+[15] = "#ffffff", /* white   */
 
 /* special colors */
-[256] = "#9d8d9e", /* foreground */
+[256] = "#6a647a", /* foreground */
 [257] = "#ffffff", /* background */
 };
 

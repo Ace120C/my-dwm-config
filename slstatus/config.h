@@ -66,8 +66,8 @@ static const char unknown_str[] = "n/a";
  */
 static const struct arg args[] = {
 	/* function format          argument */
-	{ ram_perc, "[: %s%% | ", NULL },
+	{ ram_perc, "[ : %s%% | ", NULL },
 	{ temp,       "GPU : %s°C | ",   "/sys/class/hwmon/hwmon1/temp1_input" },
-	{ cpu_perc, ": %s%% | ", NULL },
+	{ cpu_perc, " : %s%% | ", NULL },
 	{ datetime, "%s]",           "%F | %I:%M:%S %p" }
 };
