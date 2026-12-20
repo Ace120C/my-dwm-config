@@ -103,9 +103,9 @@ static const char *colorname[] = {
 [1] = "#d8a7b1", /* red     */
 [2] = "#77dd77", /* green   */
 [3] = "#FAC898", /* yellow  */
-[4] = "#4A9DAE", /* blue    */
-[5] = "#927b9c", /* magenta */
-[6] = "#77CBDA", /* cyan    */
+[4] = "#d8a7b1", /* blue    */
+[5] = "#e6e6fa", /* magenta */
+[6] = "#00FFFF", /* cyan    */
 [7] = "#ffffff", /* white   */
 
 /* 8 bright colors */
@@ -113,12 +113,13 @@ static const char *colorname[] = {
 [9]  = "#d8a7b1", /* red     */
 [10] = "#77dd77", /* green   */
 [11] = "#FAC898", /* yellow  */
-[12] = "#4A9DAE", /* blue    */
-[13] = "#927b9c", /* magenta */
-[14] = "#77CBDA", /* cyan    */
+[12] = "#d8a7b1", /* blue    */
+[13] = "#e6e6fa", /* magenta */
+[14] = "#00FFFF", /* cyan    */
 [15] = "#ffffff", /* white   */
 
 /* special colors */
+[255] = "#ffffff",
 [256] = "#6a647a", /* foreground */
 [257] = "#ffffff", /* background */
 };
